@@ -55,17 +55,21 @@ gcc -Wall -Wextra -Werror -pedantic -std=gnu89 0-bubble_sort.c 0-main.c print_ar
 ```
 
 ```bash
-gcc -Wall -Wextra -Werror -pedantic -std=gnu89 -I. tests/main.c 1-insertion_sort_list.c print_list.c -o insertion
-./insertion
+gcc -Wall -Wextra -Werror -pedantic -std=gnu89 -I. test/main.c 2-selection_sort.c print_array.c -o selection
 ```
 
 The array or list is printed after each swap:
  
 ```
 19, 48, 99, 71, 13, 52, 96, 73, 86, 7
- 
-19, 48, 71, 99, 13, 52, 96, 73, 86, 7
-19, 48, 71, 13, 99, 52, 96, 73, 86, 7
+
+7, 48, 99, 71, 13, 52, 96, 73, 86, 19
+7, 13, 99, 71, 48, 52, 96, 73, 86, 19
+7, 13, 19, 71, 48, 52, 96, 73, 86, 99
+7, 13, 19, 48, 71, 52, 96, 73, 86, 99
+7, 13, 19, 48, 52, 71, 96, 73, 86, 99
+7, 13, 19, 48, 52, 71, 73, 96, 86, 99
+7, 13, 19, 48, 52, 71, 73, 86, 96, 99
 ...
 7, 13, 19, 48, 52, 71, 73, 86, 96, 99
 ```
