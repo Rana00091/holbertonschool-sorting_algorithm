@@ -12,7 +12,7 @@ static void swap_and_print(int *array, size_t size, size_t first,
 {
 	int tmp;
 
-	if (first == second)
+	if (first == second || array[first] == array[second])
 		return;
 
 	tmp = array[first];
