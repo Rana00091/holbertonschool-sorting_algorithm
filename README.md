@@ -49,9 +49,6 @@ Each `O` file lists the best, average and worst cases, one per line.
  
 Compile a sorting function with a `main` file of your own and the matching print function:
  
-```bash
-
-```
 
 ```bash
 gcc -Wall -Wextra -Werror -pedantic -std=gnu89 -I. test/main.c 2-selection_sort.c print_array.c -o selection
