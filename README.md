@@ -50,8 +50,7 @@ Each `O` file lists the best, average and worst cases, one per line.
 Compile a sorting function with a `main` file of your own and the matching print function:
  
 ```bash
-gcc -Wall -Wextra -Werror -pedantic -std=gnu89 0-bubble_sort.c 0-main.c print_array.c -o bubble
-./bubble
+
 ```
 
 ```bash
